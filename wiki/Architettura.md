@@ -45,7 +45,7 @@ avviaGiornata()
   ├─ regolamentoPerGiornata(n)        regole progressive
   ├─ GeneratoreAnime.prossime(k)      lotto del giorno, niente doppioni
   └─ CodaArrivi.avvia(lotto)          thread produttore "coda-arrivi"
-        ⇣ (un arrivo ogni 2,5 s)
+        ⇣ (primo arrivo ~1,5 s, poi ogni 18–32 s con jitter)
 prossimaPratica()  ←──────────────── la GUI preleva quando arriva
   └─ GeneratoreFascicoli.componi()    fedina + documenti (e trappole)
 [colloquio() | denunciaImpostore() | emettiVerdetto(dest, timbro)]
@@ -68,6 +68,9 @@ Gli arrivi sono un classico **produttore-consumatore**:
   condiviso è non condividerlo);
 - lo scambio avviene solo tramite una `LinkedBlockingQueue` (thread-safe);
 - il flag di attività è `volatile` perché letto e scritto da thread diversi;
+- il ritmo è "da sportello": primo arrivo rapido, i successivi con attesa
+  casuale in un intervallo configurabile (`Random` iniettato nel
+  costruttore, come nei generatori, per test riproducibili);
 - `ferma()` fa shutdown dell'`ExecutorService` e **attende la
   terminazione**, così la coda è riavviabile in sicurezza il giorno dopo;
 - la GUI viene avvisata degli arrivi dal thread produttore e rientra nel
