@@ -11,10 +11,19 @@
 
 È lo sportello dove si svolge il gioco.
 
+- **Regolamento sempre visibile**: il pannello "Regolamento del giorno"
+  mostra in ogni momento le regole in vigore, ciascuna con la sua
+  spiegazione e i suoi parametri, più i timbri disponibili con i
+  moltiplicatori: il Funzionario sa sempre con quali criteri sta
+  giudicando. All'apertura di ogni giornata una **Circolare di servizio**
+  annuncia la regola che entra in vigore.
 - **Arrivi in tempo reale**: le anime della giornata non sono tutte
-  disponibili subito; arrivano in coda a intervalli regolari, consegnate da
-  un thread dedicato, mentre il giocatore lavora. Se lo sportello è vuoto la
-  schermata entra in stato di attesa e si riattiva da sola al primo arrivo.
+  disponibili subito; il primo arrivo è quasi immediato, i successivi
+  giungono a intervalli irregolari (18–32 secondi), consegnati da
+  un thread dedicato, mentre il giocatore lavora. Ogni arrivo è segnalato
+  da un avviso nella barra di stato e dal contatore della coda. Se lo
+  sportello è vuoto la schermata entra in stato di attesa e si riattiva da
+  sola al primo arrivo.
 - **Fascicolo**: l'elenco dei documenti della pratica (Fedina Karmica
   sempre presente, e poi eventuali Testamento, Confessione, Lettera di
   Raccomandazione). I documenti di parte possono essere segnalati come
