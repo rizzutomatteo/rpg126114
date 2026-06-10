@@ -24,10 +24,13 @@
   da un avviso nella barra di stato e dal contatore della coda. Se lo
   sportello è vuoto la schermata entra in stato di attesa e si riattiva da
   sola al primo arrivo.
-- **Fascicolo**: l'elenco dei documenti della pratica (Fedina Karmica
-  sempre presente, e poi eventuali Testamento, Confessione, Lettera di
-  Raccomandazione). I documenti di parte possono essere segnalati come
-  _fonte dubbia_. Selezionando un documento se ne legge il contenuto.
+- **Fascicolo**: l'elenco dei documenti della pratica. La **Fedina
+  Karmica** — sempre presente — è il casellario morale completo: virtù
+  registrate, peccati registrati e bilancio karmico risultante, così il
+  giocatore può confrontarlo con le soglie del regolamento. Seguono gli
+  eventuali Testamento, Confessione e Lettera di Raccomandazione; i
+  documenti di parte possono essere segnalati come _fonte dubbia_.
+  Selezionando un documento se ne legge il contenuto.
 - **Colloquio**: il Funzionario può concedere colloqui all'anima per
   ottenere dichiarazioni aggiuntive. I colloqui giornalieri sono limitati
   dalla statistica **Pazienza**.

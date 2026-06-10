@@ -15,15 +15,15 @@ Tutte le classi appartengono al package `it.unicam.cs.mpgc.rpg126114`.
 
 ## `model.documenti`
 
-| Classe                       | Responsabilità                                                                       |
-| ---------------------------- | ------------------------------------------------------------------------------------ |
-| `Documento` _(astratta)_     | Intestazione e attendibilità comuni a ogni documento                                 |
-| `FedinaKarmica`              | Documento d'ufficio (sempre attendibile) con i peccati registrati                    |
-| `Testamento`                 | Ultime volontà con anno di redazione (un anno postumo è una contraddizione)          |
-| `Confessione`                | Peccati ammessi dall'anima; sa dire quali peccati omette                             |
-| `LetteraRaccomandazione`     | Firma e peso di una raccomandazione, autentica o contraffatta                        |
-| `Fascicolo`                  | Raccoglie anima e documenti; ricerca tipizzata `trova(Class)`; valida la completezza |
-| `PraticaMalformataException` | Segnala un fascicolo non valido per il giudizio                                      |
+| Classe                       | Responsabilità                                                                                           |
+| ---------------------------- | -------------------------------------------------------------------------------------------------------- |
+| `Documento` _(astratta)_     | Intestazione e attendibilità comuni a ogni documento                                                     |
+| `FedinaKarmica`              | Documento d'ufficio (sempre attendibile) con virtù e peccati registrati e il bilancio karmico risultante |
+| `Testamento`                 | Ultime volontà con anno di redazione (un anno postumo è una contraddizione)                              |
+| `Confessione`                | Peccati ammessi dall'anima; sa dire quali peccati omette                                                 |
+| `LetteraRaccomandazione`     | Firma e peso di una raccomandazione, autentica o contraffatta                                            |
+| `Fascicolo`                  | Raccoglie anima e documenti; ricerca tipizzata `trova(Class)`; valida la completezza                     |
+| `PraticaMalformataException` | Segnala un fascicolo non valido per il giudizio                                                          |
 
 ## `model.regole`
 
