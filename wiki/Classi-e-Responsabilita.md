@@ -87,4 +87,5 @@ Tutte le classi appartengono al package `it.unicam.cs.mpgc.rpg126114`.
 | `MenuController`       | Nuova carriera, caricamento, uscita                                                                   |
 | `ScrivaniaController`  | Presenta fascicolo e coda, raccoglie colloqui/denunce/verdetti; rientra nel thread JavaFX agli arrivi |
 | `ReportController`     | Mostra il rendiconto e fa spendere i punti abilità                                                    |
-| `ArchivioController`   | Ricerca e consultazione dei verdetti di carriera                                                      |
+| `ArchivioController`   | Ricerca e consultazione dei verdetti di carriera, dal rendiconto o dalla scrivania                    |
+| `ManualeController`    | La guida in gioco: turno, procedure e carriera, con i numeri presi dalle costanti del motore          |

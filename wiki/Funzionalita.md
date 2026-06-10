@@ -3,7 +3,12 @@
 ## Menu principale
 
 - **Nuova carriera**: chiede il nome del Funzionario e inizia dalla giornata 1.
-- **Riprendi carriera**: ricarica l'ultima carriera salvata (il pulsante è
+- **Manuale del Funzionario**: la guida in gioco che spiega turno,
+  fascicolo, colloqui, impostori, timbri, carriera e salvataggio, con i
+  numeri presi dalle costanti del motore.
+- **Riprendi carriera**: ricarica l'ultima carriera salvata; sotto il
+  pulsante compare l'anteprima del salvataggio (Funzionario, giornata,
+  anime giudicate). Il pulsante è
   disabilitato se non esiste un salvataggio).
 - **Esci**.
 
@@ -29,7 +34,8 @@
   registrate, peccati registrati e bilancio karmico risultante, così il
   giocatore può confrontarlo con le soglie del regolamento. Seguono gli
   eventuali Testamento, Confessione e Lettera di Raccomandazione; i
-  documenti di parte possono essere segnalati come _fonte dubbia_.
+  sole Lettere di Raccomandazione possono avere firme contraffatte,
+  segnalate come _fonte dubbia_.
   Selezionando un documento se ne legge il contenuto.
 - **Colloquio**: il Funzionario può concedere colloqui all'anima per
   ottenere dichiarazioni aggiuntive. I colloqui giornalieri sono limitati
@@ -56,21 +62,44 @@ Ogni giornata introduce un criterio di giudizio in più:
 | 4        | Anzianità (le anime morte prima del 1700 spettano al Limbo)           |
 | 5        | Pentimento (chi confessa tutto merita il Purgatorio)                  |
 
+## Trasparenza verso il giocatore
+
+Il giocatore sa sempre che cosa sta facendo:
+
+- la **barra di stato** mostra il karma con la soglia della prossima
+  promozione (e quella di licenziamento quando il karma è negativo) e il
+  livello con Intuito e Pazienza correnti;
+- le **motivazioni a verbale** riportano il peso di ogni regola
+  applicabile, e il pannello del regolamento spiega come si combinano
+  (somma dei pesi, a parità vince la più severa) e le procedure
+  d'ufficio (denunce, impostori, anime erranti);
+- le **promozioni a metà giornata** sono annunciate, con i timbri
+  appena sbloccati;
+- ogni schermata di rendiconto conferma il **salvataggio automatico** e
+  quante **anime restano negli archivi**; chiudere la finestra a
+  giornata in corso chiede conferma perché i progressi andrebbero persi.
+
 ## Rendiconto di fine giornata
 
 Statistiche calcolate sugli esiti della giornata: casi chiusi, percentuale
-di verdetti conformi, karma maturato e smistamenti per destinazione. Qui si
-spendono i **punti abilità** guadagnati con le promozioni (ogni 50 karma):
+di verdetti conformi, karma maturato e smistamenti per destinazione, più
+la circolare con la regola che entra in vigore domani e il conto delle
+anime rimaste negli archivi. Qui si spendono i **punti abilità**
+guadagnati con le promozioni (ogni 50 karma), spiegati a schermo:
 
 - **Intuito**: premio karma extra sui verdetti corretti;
 - **Pazienza**: un colloquio in più al giorno.
 
-La chiusura della giornata **salva automaticamente** la carriera.
+La chiusura della giornata **salva automaticamente** la carriera (e la
+schermata lo conferma).
 
 ## Archivio
 
 Consultazione di tutti i verdetti emessi in carriera con **ricerca per
 nome** istantanea e conteggio degli smistamenti per destinazione.
+Raggiungibile dal rendiconto e **anche dalla scrivania** durante il
+giudizio — utile quando un nome suona familiare e si sospetta un
+impostore.
 
 ## Fine carriera
 
