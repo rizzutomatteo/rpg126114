@@ -73,10 +73,12 @@ Il giocatore sa sempre che cosa sta facendo:
   dell'anima — la stessa identità anagrafica usata dall'archivio, utile
   per la regola dell'anzianità, i testamenti postumi e la caccia agli
   impostori — e le lettere dichiarano l'influenza del firmatario;
-- le **motivazioni a verbale** riportano il peso di ogni regola
-  applicabile, e il pannello del regolamento spiega come si combinano
-  (somma dei pesi, a parità vince la più severa) e le procedure
-  d'ufficio (denunce, impostori, anime erranti);
+- il pannello del regolamento elenca le regole **dalla più recente**,
+  ciascuna con una spiegazione breve, e ricorda la regola di decisione
+  (vince la regola più recente che si applica) e le procedure d'ufficio
+  (denunce, impostori, anime erranti);
+- le **motivazioni a verbale** indicano per ogni regola applicabile cosa
+  ha rilevato e quale ha deciso;
 - le **promozioni a metà giornata** sono annunciate, con i timbri
   appena sbloccati;
 - ogni schermata di rendiconto conferma il **salvataggio automatico** e

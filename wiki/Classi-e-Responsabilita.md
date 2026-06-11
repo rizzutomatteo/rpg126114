@@ -37,7 +37,7 @@ Tutte le classi appartengono al package `it.unicam.cs.mpgc.rpg126114`.
 | `RegolaRaccomandazione`             | Pesa le firme autentiche verso il Paradiso, punisce quelle contraffatte                                                              |
 | `RegolaAnzianita`                   | Smista al Limbo le anime morte prima dell'anno limite                                                                                |
 | `RegolaPentimento`                  | Premia con il Purgatorio le confessioni complete                                                                                     |
-| `Regolamento`                       | Combina gli esiti delle regole attive: vince il peso totale, a parità la destinazione più severa                                     |
+| `Regolamento`                       | Insieme di regole ordinate per anzianità: tra quelle applicabili decide la più recente, le altre restano pareri non vincolanti       |
 
 ## `model.verdetti`
 

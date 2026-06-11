@@ -29,8 +29,9 @@ public class RegolaDelLunedi implements Regola {
 ```
 
 Per attivarla basta aggiungerla nel `CalendarioRegolamenti`
-alla giornata desiderata. **Nessun'altra classe va toccata**: il
-`Regolamento` combina qualunque insieme di regole, la GUI mostra le
+alla giornata desiderata: comparendo in fondo alla lista sarà la più
+recente e quindi prioritaria. **Nessun'altra classe va toccata**: il
+`Regolamento` applica qualunque insieme di regole, la GUI mostra le
 motivazioni di qualunque regola. Nei test, una regola si può esprimere
 anche come lambda.
 
