@@ -30,7 +30,8 @@ Tutte le classi appartengono al package `it.unicam.cs.mpgc.rpg126114`.
 | Classe                              | Responsabilità                                                                                                                       |
 | ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
 | `Regola` _(interfaccia funzionale)_ | Contratto di un criterio di giudizio: esamina un fascicolo e produce un esito se applicabile — è il punto di estensione del progetto |
-| `Esito`                             | Oggetto valore: destinazione suggerita, peso e motivazione a verbale                                                                 |
+| `Esito`                             | Oggetto valore: destinazione suggerita, peso (con i livelli nominati indizio/forte/determinante) e motivazione a verbale             |
+| `Verbale`                           | Oggetto valore: destinazione prevista e motivazioni, prodotti da un'unica valutazione delle regole                                   |
 | `RegolaBilancioKarmico`             | Confronta il bilancio virtù−peccati con le soglie di beatitudine e dannazione                                                        |
 | `RegolaContraddizioni`              | Condanna testamenti postumi e peccati capitali taciuti in confessione                                                                |
 | `RegolaRaccomandazione`             | Pesa le firme autentiche verso il Paradiso, punisce quelle contraffatte                                                              |
@@ -57,15 +58,16 @@ Tutte le classi appartengono al package `it.unicam.cs.mpgc.rpg126114`.
 
 ## `engine`
 
-| Classe                | Responsabilità                                                                                                                              |
-| --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| `GeneratoreAnime`     | Distribuisce le anime dal pool senza ripetere le giudicate; inserisce impostori con probabilità configurabile; prepara il lotto giornaliero |
-| `GeneratoreFascicoli` | Compone i fascicoli seminando documenti accessori e contraddizioni                                                                          |
-| `CodaArrivi`          | Produttore-consumatore: consegna il lotto su un thread dedicato tramite `BlockingQueue`                                                     |
-| `ValutatoreVerdetti`  | Confronta il verdetto con il regolamento e calcola il karma (Intuito e timbro inclusi)                                                      |
-| `EsitoValutazione`    | Oggetto valore: esito del confronto con karma e motivazioni                                                                                 |
-| `GiornataService`     | Orchestratore della giornata: regolamento progressivo, pratiche, colloqui, denunce, verdetti e chiusura con report                          |
-| `ReportGiornata`      | Rendiconto statistico della giornata calcolato con gli stream                                                                               |
+| Classe                  | Responsabilità                                                                                                                              |
+| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| `GeneratoreAnime`       | Distribuisce le anime dal pool senza ripetere le giudicate; inserisce impostori con probabilità configurabile; prepara il lotto giornaliero |
+| `GeneratoreFascicoli`   | Compone i fascicoli seminando documenti accessori e contraddizioni                                                                          |
+| `CodaArrivi`            | Produttore-consumatore: consegna il lotto su un thread dedicato tramite `BlockingQueue`                                                     |
+| `ValutatoreVerdetti`    | Confronta il verdetto con il regolamento e calcola il karma (Intuito e timbro inclusi)                                                      |
+| `EsitoValutazione`      | Oggetto valore: esito del confronto con karma e motivazioni                                                                                 |
+| `CalendarioRegolamenti` | Stabilisce quali regole entrano in vigore in ogni giornata: la configurazione del regolamento, separata dall'orchestrazione                 |
+| `GiornataService`       | Orchestratore della giornata: pratiche, colloqui, denunce, verdetti e chiusura con report, col regolamento chiesto al calendario            |
+| `ReportGiornata`        | Rendiconto statistico della giornata calcolato con gli stream                                                                               |
 
 ## `persistence`
 

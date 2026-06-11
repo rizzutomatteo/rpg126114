@@ -42,7 +42,7 @@ ricevono le dipendenze dal costruttore tramite la controller-factory del
 
 ```
 avviaGiornata()
-  ├─ regolamentoPerGiornata(n)        regole progressive
+  ├─ CalendarioRegolamenti.regolamentoPer(n)   regole progressive
   ├─ GeneratoreAnime.prossime(k)      lotto del giorno, niente doppioni
   └─ CodaArrivi.avvia(lotto)          thread produttore "coda-arrivi"
         ⇣ (primo arrivo ~1,5 s, poi ogni 18–32 s con jitter)

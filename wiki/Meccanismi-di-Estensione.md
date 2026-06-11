@@ -28,7 +28,7 @@ public class RegolaDelLunedi implements Regola {
 }
 ```
 
-Per attivarla basta aggiungerla in `GiornataService.regolamentoPerGiornata`
+Per attivarla basta aggiungerla nel `CalendarioRegolamenti`
 alla giornata desiderata. **Nessun'altra classe va toccata**: il
 `Regolamento` combina qualunque insieme di regole, la GUI mostra le
 motivazioni di qualunque regola. Nei test, una regola si può esprimere
