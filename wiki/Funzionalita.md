@@ -69,6 +69,10 @@ Il giocatore sa sempre che cosa sta facendo:
 - la **barra di stato** mostra il karma con la soglia della prossima
   promozione (e quella di licenziamento quando il karma è negativo) e il
   livello con Intuito e Pazienza correnti;
+- lo **sportello** intesta ogni pratica con nome e anno di morte
+  dell'anima — la stessa identità anagrafica usata dall'archivio, utile
+  per la regola dell'anzianità, i testamenti postumi e la caccia agli
+  impostori — e le lettere dichiarano l'influenza del firmatario;
 - le **motivazioni a verbale** riportano il peso di ogni regola
   applicabile, e il pannello del regolamento spiega come si combinano
   (somma dei pesi, a parità vince la più severa) e le procedure

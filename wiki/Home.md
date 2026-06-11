@@ -39,5 +39,5 @@ concorrenza, persistenza con Gson, JUnit, Gradle e Git.
 ./gradlew run     # avvio dell'applicazione
 ```
 
-Non serve installare nulla a parte un JDK qualsiasi per avviare il wrapper:
-la toolchain Gradle scarica da sola il JDK richiesto dal progetto.
+Non serve installare nulla a parte un JDK 17 o superiore per avviare il
+wrapper: la toolchain Gradle scarica da sola il JDK richiesto dal progetto.
